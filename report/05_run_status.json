@@ -1,0 +1,19 @@
+{
+  "updated_at": "2026-12-07T07:44:04.826925+03:00",
+  "total": 900,
+  "expected": 900,
+  "models": {
+    "GPT-OSS 120B": 300,
+    "GPT-OSS 20B": 300,
+    "Nemotron 3 Ultra": 300
+  },
+  "parse_failed": {
+    "GPT-OSS 20B": 42,
+    "Nemotron 3 Ultra": 2
+  },
+  "status": {
+    "GPT-OSS 120B": "завершено",
+    "GPT-OSS 20B": "завершено",
+    "Nemotron 3 Ultra": "завершено"
+  }
+}

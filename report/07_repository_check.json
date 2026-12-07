@@ -1,0 +1,23 @@
+{
+  "target": "ADyukin/coursework-testing-crosswords",
+  "visibility": "private",
+  "file_count": 77,
+  "total_bytes": 19888041,
+  "secret_match_paths": [],
+  "frozen_input_hashes_valid": true,
+  "document_review": {
+    "pages": 44,
+    "visually_reviewed_pages": 44,
+    "characters": 77595,
+    "toc_entries_checked": 35,
+    "figures": 10,
+    "cards": 50,
+    "checks_passed": true,
+    "confidence_percent": 99,
+    "checks": [
+      "Визуальная проверка всех страниц после рендеринга DOCX",
+      "Сверка содержания, карточек, рисунков и колонтитулов",
+      "Проверка неизменности исходных файлов и отсутствия ключей в публикации"
+    ]
+  }
+}

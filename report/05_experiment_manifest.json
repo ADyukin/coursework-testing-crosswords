@@ -1,0 +1,29 @@
+{
+  "models": [
+    {
+      "name": "GPT-OSS 120B",
+      "id": "openai/gpt-oss-120b",
+      "provider": "Groq",
+      "gap": 15
+    },
+    {
+      "name": "GPT-OSS 20B",
+      "id": "openai/gpt-oss-20b",
+      "provider": "Groq",
+      "gap": 15
+    },
+    {
+      "name": "Nemotron 3 Ultra",
+      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "provider": "Kilo Gateway",
+      "gap": 19.0
+    }
+  ],
+  "generation_parameters": "default",
+  "history": false,
+  "cognemes_per_request": 1,
+  "kilo_workers": 4,
+  "kilo_min_start_interval_seconds": 19.0,
+  "excluded_candidate": "ALLaM 2 7B: проверочный ответ остается в журнале, не входит в итоговые 900",
+  "instructions_unchanged": true
+}

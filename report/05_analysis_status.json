@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-07T07:48:38.086346+03:00",
+  "collection_complete": true,
+  "calculations_complete": true,
+  "notebook_executed": true,
+  "figures_visually_checked": true,
+  "answers": 900,
+  "parse_ok": 856,
+  "parse_failed": 44,
+  "unique_error_cognemes": 4,
+  "error_requirement_met": false,
+  "note": "Сбор, расчеты, ноутбук, рисунки и раздел 4 РПЗ оформлены и проверены. Устранимые замечания аудита закрыты. Остается согласование четырех различных ошибочных когнем вместо пяти.",
+  "section4_file": "report/05_section_4.docx",
+  "section4_pages": 10,
+  "section4_render_checked": true,
+  "outdated_note_removed": true,
+  "postfix_audit_passed": true
+}

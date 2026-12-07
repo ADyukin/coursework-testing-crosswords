@@ -1,0 +1,32 @@
+[
+  {
+    "original_name": "Комплект_КП_2026-1.zip",
+    "file": "report/source_materials/Комплект_КП_2026-1.zip",
+    "sha256": "c548e9a3770180378da6a95b0b6ce911bae538633b3e9576221bba7b654924e0",
+    "bytes": 93163
+  },
+  {
+    "original_name": "Методические_рекомендации_КП_2026.pdf",
+    "file": "report/source_materials/Методические_рекомендации_КП_2026.pdf",
+    "sha256": "a624c78f7a642f9ce150723df0e0c4bf9b3317d124eed45d40fab98cfb36949a",
+    "bytes": 563268
+  },
+  {
+    "original_name": "kursovoy_krossvord.pdf",
+    "file": "report/source_materials/kursovoy_krossvord.pdf",
+    "sha256": "cc8fbbc2889fb0b03ae349dd736a69c4246708e1bcbbf6f6f26343333ac52689",
+    "bytes": 503531
+  },
+  {
+    "original_name": "когнемы дюкин.csv",
+    "file": "data/source_annotations/когнемы дюкин.csv",
+    "sha256": "04ddebb673e49337bd8de86f50deba14cc8732fa99818e6bd1c7bf7cf2d35e20",
+    "bytes": 2315
+  },
+  {
+    "original_name": "когнемы бакулин.csv",
+    "file": "data/source_annotations/когнемы бакулин.csv",
+    "sha256": "236019d2b6f27460747a0857ac1e66419aaaaaef9ae71417fe7146cf2128e51b",
+    "bytes": 2369
+  }
+]
