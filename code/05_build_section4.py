@@ -70,11 +70,13 @@ def equation(doc):
     den.extend([math_run('1 − '),subscript('p','e')]);fraction.extend([num,den]);math.append(fraction);p._p.append(outer)
 
 
-def build(save=True):
-    h=json.loads((ROOT/'report/05_human_results.json').read_text())
-    r=json.loads((ROOT/'report/05_models_results.json').read_text())
+def build(save=True, reuse_figures=False):
+    h=json.loads((ROOT/'report/05_human_results.json').read_text(encoding='utf-8-sig'))
+    r=json.loads((ROOT/'report/05_models_results.json').read_text(encoding='utf-8-sig'))
     assert r['rows']==900 and r['unique_error_cognemes']==4
-    matrix_path=report_matrix(r)
+    matrix_path=ROOT/'figures/05_report_confusion.png'
+    if not reuse_figures or not matrix_path.is_file():
+        report_matrix(r)
     doc=Document();section=doc.sections[0]
     section.page_width=Cm(21);section.page_height=Cm(29.7)
     section.left_margin=Cm(3);section.right_margin=Cm(1.5)
@@ -100,11 +102,11 @@ def build(save=True):
     field=OxmlElement('w:fldSimple');field.set(qn('w:instr'),'PAGE')
     run=OxmlElement('w:r');properties=OxmlElement('w:rPr');size=OxmlElement('w:sz');size.set(qn('w:val'),'20');properties.append(size);run.append(properties)
     text=OxmlElement('w:t');text.text='1';run.append(text);field.append(run);p._p.append(field)
-    p=header.add_paragraph('Дюкин А. В., Бакулин И.   231-329');p.alignment=WD_ALIGN_PARAGRAPH.RIGHT
+    p=header.add_paragraph('Дюкин А. В., Бакулин И. А.   231-329');p.alignment=WD_ALIGN_PARAGRAPH.RIGHT
     p.paragraph_format.first_line_indent=Cm(0);p.paragraph_format.space_after=Pt(0)
     for run in p.runs:run.font.size=Pt(10)
     props=doc.core_properties;props.title='Раздел 4 Ветка А Согласие разметчиков и классификация когнем'
-    props.author='Дюкин А. В.; Бакулин И.';props.subject='Курсовой проект по дисциплине Основы тестирования'
+    props.author='Дюкин А. В.; Бакулин И. А.';props.subject='Курсовой проект по дисциплине Основы тестирования'
 
     def paragraph(text):return doc.add_paragraph(text)
     def heading(text,page=False,level=1):

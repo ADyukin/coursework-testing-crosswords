@@ -29,9 +29,15 @@
   "sec4_6": 23,
   "sec4_7": 24,
   "sec4_8": 27,
-  "technology": 28,
-  "conclusion": 30,
-  "literature": 31,
-  "appendix_a": 32,
-  "appendix_b": 34
+  "chapter5": 28,
+  "sec5_1": 28,
+  "sec5_2": 28,
+  "sec5_3": 29,
+  "sec5_4": 30,
+  "sec5_5": 32,
+  "technology": 33,
+  "conclusion": 35,
+  "literature": 36,
+  "appendix_a": 37,
+  "appendix_b": 39
 }

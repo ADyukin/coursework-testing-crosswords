@@ -1,7 +1,7 @@
 {
-  "file": "report/07_explanatory_note.docx",
-  "characters": 77595,
-  "scope": "задания 1–5",
+  "file": "report\\07_explanatory_note.docx",
+  "characters": 88348,
+  "scope": "задания 1–6",
   "outline": [
     {
       "title": "Введение",
@@ -154,6 +154,36 @@
       "level": 2
     },
     {
+      "title": "5 Ветка Б",
+      "key": "chapter5",
+      "level": 1
+    },
+    {
+      "title": "5.1 Распределение когнем и уровни подсказок",
+      "key": "sec5_1",
+      "level": 2
+    },
+    {
+      "title": "5.2 Влияние подсказок",
+      "key": "sec5_2",
+      "level": 2
+    },
+    {
+      "title": "5.3 Разгадываемость по видам когнем",
+      "key": "sec5_3",
+      "level": 2
+    },
+    {
+      "title": "5.4 Разбор отдельных ответов моделей",
+      "key": "sec5_4",
+      "level": 2
+    },
+    {
+      "title": "5.5 Выводы",
+      "key": "sec5_5",
+      "level": 2
+    },
+    {
       "title": "Технология проведения исследования",
       "key": "technology",
       "level": 1
@@ -180,5 +210,6 @@
     }
   ],
   "card_count": 50,
-  "llm_answers": 900
+  "llm_answers": 900,
+  "solving_answers": 100
 }
